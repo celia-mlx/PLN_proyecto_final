@@ -11,7 +11,7 @@ Análisis, reproducción y evaluación del modelo [`pysentimiento/robertuito-sen
 |---|---|
 | `parte2_robertuito_teoria.ipynb` | Carga el modelo con `pipeline` y paso a paso (`AutoTokenizer` → `AutoModel` → logits → softmax → etiqueta). Inspecciona la arquitectura (12 capas, 12 cabezas, d = 768, 108.8 M de parámetros), el tokenizador y genera el diagrama |
 | `parte3_evaluacion_muchocine_2.ipynb` | Evalúa el modelo en el corpus MuchoCine (críticas de cine, 3 872 textos): varios experimentos de texto y preprocesamiento, y ajuste fino con partición 70/10/20 |
-| `muchocine_local.py` | Carga local del corpus MuchoCine (debe estar junto al notebook de la Parte 3) |
+| `proyecto_final_pln_completo.ipynb` | las partes 2 y 3 hechas juntas |
 | `requirements.txt` | Dependencias con versiones |
 | `reporte.pdf` | Reporte escrito (Partes 1 a 3) |
 
