@@ -14,6 +14,8 @@ Análisis, reproducción y evaluación del modelo [`pysentimiento/robertuito-sen
 | `proyecto_final_pln_completo.ipynb` | las partes 2 y 3 hechas juntas |
 | `requirements.txt` | Dependencias con versiones |
 | `reporte.pdf` | Reporte escrito (Partes 1 a 3) |
+| `Spanish-Movie-Reviews-main` | Dataset |
+| `muchocine_local.py` | Archivo de descarga de datos |
 
 ## Cómo ejecutar
 
