@@ -38,7 +38,7 @@ mv Spanish-Movie-Reviews Spanish-Movie-Reviews-main
 | Elemento | Valor |
 |---|---|
 | Semilla | `42` (`random`, `numpy`, `torch`) |
-| Hardware | Tesla T4 (Parte 2) · [GPU de la Parte 3: completar] · funciona en CPU, más lento |
+| Hardware | Tesla T4 (Parte 2) · funciona en CPU, más lento |
 | Versiones | Python 3.12/3.13 · transformers 4.57.6 · torch 2.14.1 · pandas 2.2.3 · numpy 2.4.6 |
 | Datos | MuchoCine (Cruz et al., 2008), 3 872 críticas tras omitir 6 XML mal formados |
 | Tiempo aproximado | Evaluación por fragmentos ≈ 17 min; ajuste fino ≈ 2 min por época (GPU) |
